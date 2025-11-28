@@ -1,0 +1,25 @@
+body{
+    background-image: url(/home/student/Рабочий стол/reposi/i.webp);
+}
+#txtus{
+    text-align: center;
+}
+h1{
+    color:white
+}
+#txtus{
+    -webkit-text-stroke: 1px pink; 
+}
+.image{
+    display: flex;
+    justify-content: center;
+}
+#i5{
+    display: flex; 
+    justify-content: end; 
+    padding-left: 80%;
+    width: 20%;
+}
+.image{
+    padding-top: 35px;
+}
